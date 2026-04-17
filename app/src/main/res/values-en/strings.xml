@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PrintDemo</string>
+    <string name="disconnect_printer">Disconnect</string>
+    <string name="not_connected">Not connected</string>
+    <string name="connected">Connected</string>
+    <string name="connect_fail">Connect fail</string>
+    <string name="toast_printer_not_connect">Priniter not connected</string>
+    <string name="toast_not_generate_picture">Please gen picture</string>
+    <string name="filter">Search for a Bluetooth printer</string>
+</resources>

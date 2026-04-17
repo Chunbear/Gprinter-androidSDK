@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">打印Demo</string>
+    <string name="disconnect_printer">断开连接</string>
+    <string name="not_connected">未连接</string>
+    <string name="connected">已连接</string>
+    <string name="connect_fail">连接失败</string>
+    <string name="toast_printer_not_connect">未连接打印机</string>
+
+    <string name="toast_not_generate_picture">请生成图片</string>
+    <string name="filter">搜索蓝牙打印机</string>
+    <string name="connection_type">连接方式</string>
+    <string name="connection_all">全部</string>
+    <string name="connection_bluetooth">蓝牙</string>
+    <string name="connection_usb">USB</string>
+    <string name="connection_serial">串口</string>
+    <string-array name="connection_types">
+        <item>@string/connection_all</item>
+        <item>@string/connection_bluetooth</item>
+        <item>@string/connection_usb</item>
+        <item>@string/connection_serial</item>
+    </string-array>
+
+</resources>

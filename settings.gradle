@@ -1,0 +1,4 @@
+rootProject.name = "printer-sdk-demo"
+include ':app'
+// sdk2模块已移除，现在使用AAR包依赖（app/libs/sdk2.aar）
+// include ':sdk2'
